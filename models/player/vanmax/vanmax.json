@@ -4,6 +4,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 656,
+							"texid": 0
+						}, 
+						{
+							"polys": 536,
+							"texid": 1
+						}, 
+						{
+							"polys": 628,
+							"texid": 2
+						}, 
+						{
+							"polys": 756,
+							"texid": 3
+						}
+					],
 					"name": "vanMax",
 					"polys": 2576,
 					"verts": 1406

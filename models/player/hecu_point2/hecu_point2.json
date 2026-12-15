@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 902,
+							"texid": 0
+						}
+					],
 					"name": "Hair",
 					"polys": 902,
 					"verts": 245
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 472,
+							"texid": 1
+						}, 
+						{
+							"polys": 232,
+							"texid": 2
+						}
+					],
 					"name": "Head",
 					"polys": 704,
 					"verts": 370
@@ -45,6 +61,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 398,
+							"texid": 3
+						}, 
+						{
+							"polys": 1288,
+							"texid": 4
+						}
+					],
 					"name": "Gear_Helmet2",
 					"polys": 1686,
 					"verts": 943
@@ -55,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 880,
+							"texid": 5
+						}
+					],
 					"name": "Gear_Mask",
 					"polys": 880,
 					"verts": 474
@@ -65,6 +97,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 326,
+							"texid": 6
+						}, 
+						{
+							"polys": 738,
+							"texid": 7
+						}, 
+						{
+							"polys": 504,
+							"texid": 8
+						}, 
+						{
+							"polys": 390,
+							"texid": 9
+						}, 
+						{
+							"polys": 952,
+							"texid": 10
+						}, 
+						{
+							"polys": 116,
+							"texid": 11
+						}
+					],
 					"name": "Body",
 					"polys": 3026,
 					"verts": 1613
@@ -75,6 +133,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1018,
+							"texid": 12
+						}, 
+						{
+							"polys": 616,
+							"texid": 13
+						}
+					],
 					"name": "Gear_Vest",
 					"polys": 1634,
 					"verts": 925
@@ -85,6 +153,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 132,
+							"texid": 14
+						}
+					],
 					"name": "Skirt",
 					"polys": 132,
 					"verts": 88
@@ -95,6 +169,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 132,
+							"texid": 14
+						}
+					],
 					"name": "Skirt_b",
 					"polys": 132,
 					"verts": 88
@@ -105,6 +185,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1636,
+							"texid": 15
+						}, 
+						{
+							"polys": 672,
+							"texid": 16
+						}
+					],
 					"name": "Gear_Leg",
 					"polys": 2308,
 					"verts": 1424

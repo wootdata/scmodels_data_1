@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 183,
+							"texid": 0
+						}, 
+						{
+							"polys": 251,
+							"texid": 1
+						}, 
+						{
+							"polys": 197,
+							"texid": 2
+						}, 
+						{
+							"polys": 56,
+							"texid": 3
+						}
+					],
 					"name": "BARNEY-X_Template_Biped1",
 					"polys": 687,
 					"verts": 409

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 721,
+							"texid": 0
+						}
+					],
 					"name": "leon",
 					"polys": 721,
 					"verts": 405

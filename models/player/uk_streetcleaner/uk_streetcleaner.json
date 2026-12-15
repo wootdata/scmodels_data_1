@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 986,
+							"texid": 0
+						}, 
+						{
+							"polys": 50,
+							"texid": 1
+						}
+					],
 					"name": "scbody",
 					"polys": 1036,
 					"verts": 571
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 258,
+							"texid": 0
+						}
+					],
 					"name": "skirt",
 					"polys": 258,
 					"verts": 150

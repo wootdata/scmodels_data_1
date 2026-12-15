@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 231,
+							"texid": 0
+						}, 
+						{
+							"polys": 327,
+							"texid": 1
+						}, 
+						{
+							"polys": 520,
+							"texid": 2
+						}, 
+						{
+							"polys": 701,
+							"texid": 3
+						}, 
+						{
+							"polys": 836,
+							"texid": 4
+						}, 
+						{
+							"polys": 457,
+							"texid": 5
+						}
+					],
 					"name": "nekomizugi",
 					"polys": 3072,
 					"verts": 1667

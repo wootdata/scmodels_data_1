@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1688,
+							"texid": 0
+						}
+					],
 					"name": "Mrbond123",
 					"polys": 1688,
 					"verts": 900
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2470,
+							"texid": 0
+						}
+					],
 					"name": "mrbond2",
 					"polys": 2470,
 					"verts": 1335
@@ -45,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 729,
+							"texid": 1
+						}, 
+						{
+							"polys": 102,
+							"texid": 2
+						}
+					],
 					"name": "hair",
 					"polys": 831,
 					"verts": 693
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 18,
+							"texid": 3
+						}
+					],
 					"name": "[TaskForce141]Badge",
 					"polys": 18,
 					"verts": 13
@@ -65,6 +93,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 286,
+							"texid": 4
+						}, 
+						{
+							"polys": 168,
+							"texid": 5
+						}, 
+						{
+							"polys": 140,
+							"texid": 6
+						}, 
+						{
+							"polys": 184,
+							"texid": 7
+						}, 
+						{
+							"polys": 950,
+							"texid": 8
+						}, 
+						{
+							"polys": 80,
+							"texid": 9
+						}, 
+						{
+							"polys": 188,
+							"texid": 10
+						}, 
+						{
+							"polys": 188,
+							"texid": 11
+						}
+					],
 					"name": "upper_uniform",
 					"polys": 2184,
 					"verts": 1183
@@ -75,6 +137,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 330,
+							"texid": 12
+						}, 
+						{
+							"polys": 260,
+							"texid": 13
+						}, 
+						{
+							"polys": 256,
+							"texid": 14
+						}, 
+						{
+							"polys": 320,
+							"texid": 15
+						}, 
+						{
+							"polys": 78,
+							"texid": 16
+						}, 
+						{
+							"polys": 970,
+							"texid": 17
+						}, 
+						{
+							"polys": 54,
+							"texid": 18
+						}
+					],
 					"name": "low_body_grenade_equip",
 					"polys": 2268,
 					"verts": 1333
@@ -85,6 +177,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 148,
+							"texid": 19
+						}, 
+						{
+							"polys": 372,
+							"texid": 20
+						}, 
+						{
+							"polys": 520,
+							"texid": 21
+						}, 
+						{
+							"polys": 372,
+							"texid": 22
+						}
+					],
 					"name": "battery",
 					"polys": 1412,
 					"verts": 273
@@ -95,6 +205,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 620,
+							"texid": 23
+						}, 
+						{
+							"polys": 6,
+							"texid": 24
+						}
+					],
 					"name": "shotgun",
 					"polys": 626,
 					"verts": 335

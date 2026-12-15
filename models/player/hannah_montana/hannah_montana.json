@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 300,
+							"texid": 0
+						}, 
+						{
+							"polys": 404,
+							"texid": 1
+						}, 
+						{
+							"polys": 1170,
+							"texid": 2
+						}, 
+						{
+							"polys": 116,
+							"texid": 3
+						}, 
+						{
+							"polys": 1316,
+							"texid": 4
+						}
+					],
 					"name": "Mike-Hannah_Montana1",
 					"polys": 3306,
 					"verts": 1431
@@ -35,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1982,
+							"texid": 5
+						}
+					],
 					"name": "Mike-Hannah_Montana3",
 					"polys": 1982,
 					"verts": 1039
@@ -45,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1760,
+							"texid": 6
+						}
+					],
 					"name": "Mike-Hannah_Montana4",
 					"polys": 1760,
 					"verts": 520
@@ -55,6 +89,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1188,
+							"texid": 2
+						}, 
+						{
+							"polys": 36,
+							"texid": 7
+						}, 
+						{
+							"polys": 302,
+							"texid": 8
+						}
+					],
 					"name": "Mike-Hannah_Montana2",
 					"polys": 1526,
 					"verts": 655

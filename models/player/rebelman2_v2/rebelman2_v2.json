@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 878,
+							"texid": 0
+						}, 
+						{
+							"polys": 55,
+							"texid": 1
+						}
+					],
 					"name": "natoassault",
 					"polys": 933,
 					"verts": 517

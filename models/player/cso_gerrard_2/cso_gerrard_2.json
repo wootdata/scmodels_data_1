@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2057,
+							"texid": 0
+						}
+					],
 					"name": "NEXON_CSO_NEW_CT",
 					"polys": 2057,
 					"verts": 1123
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 282,
+							"texid": 1
+						}
+					],
 					"name": "cap_xmas_newct",
 					"polys": 282,
 					"verts": 145

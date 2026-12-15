@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 678,
+							"texid": 0
+						}
+					],
 					"name": "RUGAL_BODY1",
 					"polys": 678,
 					"verts": 390
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2136,
+							"texid": 0
+						}
+					],
 					"name": "RUGAL_BODY2",
 					"polys": 2136,
 					"verts": 1070
@@ -45,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2458,
+							"texid": 0
+						}, 
+						{
+							"polys": 120,
+							"texid": 1
+						}
+					],
 					"name": "RUGAL_HEAD",
 					"polys": 2578,
 					"verts": 1316

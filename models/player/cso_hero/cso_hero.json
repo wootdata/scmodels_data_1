@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2165,
+							"texid": 0
+						}
+					],
 					"name": "windleo_vip",
 					"polys": 2165,
 					"verts": 1177

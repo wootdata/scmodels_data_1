@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1095,
+							"texid": 0
+						}, 
+						{
+							"polys": 308,
+							"texid": 1
+						}
+					],
 					"name": "GSG9",
 					"polys": 1403,
 					"verts": 781

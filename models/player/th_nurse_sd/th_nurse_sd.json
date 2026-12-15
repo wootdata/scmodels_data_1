@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 147,
+							"texid": 0
+						}, 
+						{
+							"polys": 831,
+							"texid": 1
+						}, 
+						{
+							"polys": 618,
+							"texid": 2
+						}, 
+						{
+							"polys": 36,
+							"texid": 3
+						}, 
+						{
+							"polys": 1423,
+							"texid": 4
+						}, 
+						{
+							"polys": 458,
+							"texid": 5
+						}
+					],
 					"name": "NURSE_REF",
 					"polys": 3513,
 					"verts": 1807

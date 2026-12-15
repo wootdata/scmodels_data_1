@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 953,
+							"texid": 0
+						}
+					],
 					"name": "Dreadstar",
 					"polys": 953,
 					"verts": 488

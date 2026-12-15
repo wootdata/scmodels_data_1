@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2832,
+							"texid": 0
+						}
+					],
 					"name": "_elf_top_new",
 					"polys": 2832,
 					"verts": 1444
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1130,
+							"texid": 1
+						}
+					],
 					"name": "_elf_legs_new",
 					"polys": 1130,
 					"verts": 593
@@ -45,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 16,
+							"texid": 2
+						}, 
+						{
+							"polys": 16,
+							"texid": 3
+						}
+					],
 					"name": "_elf_glow",
 					"polys": 32,
 					"verts": 27

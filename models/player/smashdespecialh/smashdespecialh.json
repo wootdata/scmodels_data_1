@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 516,
+							"texid": 0
+						}, 
+						{
+							"polys": 56,
+							"texid": 1
+						}, 
+						{
+							"polys": 274,
+							"texid": 2
+						}, 
+						{
+							"polys": 204,
+							"texid": 3
+						}, 
+						{
+							"polys": 180,
+							"texid": 4
+						}, 
+						{
+							"polys": 46,
+							"texid": 5
+						}, 
+						{
+							"polys": 40,
+							"texid": 6
+						}, 
+						{
+							"polys": 64,
+							"texid": 7
+						}
+					],
 					"name": "soldier_player_shotgun",
 					"polys": 1380,
 					"verts": 759
@@ -35,6 +69,60 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 245,
+							"texid": 8
+						}, 
+						{
+							"polys": 290,
+							"texid": 9
+						}, 
+						{
+							"polys": 342,
+							"texid": 10
+						}, 
+						{
+							"polys": 122,
+							"texid": 11
+						}, 
+						{
+							"polys": 312,
+							"texid": 12
+						}, 
+						{
+							"polys": 54,
+							"texid": 13
+						}, 
+						{
+							"polys": 32,
+							"texid": 14
+						}, 
+						{
+							"polys": 12,
+							"texid": 15
+						}, 
+						{
+							"polys": 815,
+							"texid": 5
+						}, 
+						{
+							"polys": 40,
+							"texid": 6
+						}, 
+						{
+							"polys": 484,
+							"texid": 7
+						}, 
+						{
+							"polys": 156,
+							"texid": 16
+						}, 
+						{
+							"polys": 160,
+							"texid": 17
+						}
+					],
 					"name": "soldier_player_body",
 					"polys": 3064,
 					"verts": 1642

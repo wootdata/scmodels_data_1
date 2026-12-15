@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1077,
+							"texid": 0
+						}
+					],
 					"name": "sas",
 					"polys": 1077,
 					"verts": 591
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 322,
+							"texid": 1
+						}, 
+						{
+							"polys": 8,
+							"texid": 2
+						}
+					],
 					"name": "sas-head1",
 					"polys": 330,
 					"verts": 192

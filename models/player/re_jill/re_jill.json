@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 548,
+							"texid": 0
+						}, 
+						{
+							"polys": 386,
+							"texid": 1
+						}, 
+						{
+							"polys": 171,
+							"texid": 2
+						}, 
+						{
+							"polys": 28,
+							"texid": 3
+						}, 
+						{
+							"polys": 338,
+							"texid": 4
+						}, 
+						{
+							"polys": 154,
+							"texid": 5
+						}
+					],
 					"name": "clark_ref",
 					"polys": 1625,
 					"verts": 897

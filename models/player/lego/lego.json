@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 518,
+							"texid": 0
+						}
+					],
 					"name": "lego",
 					"polys": 518,
 					"verts": 271

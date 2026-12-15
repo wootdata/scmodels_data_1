@@ -4,6 +4,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 26,
+							"texid": 0
+						}, 
+						{
+							"polys": 399,
+							"texid": 1
+						}, 
+						{
+							"polys": 333,
+							"texid": 2
+						}, 
+						{
+							"polys": 252,
+							"texid": 3
+						}, 
+						{
+							"polys": 312,
+							"texid": 4
+						}, 
+						{
+							"polys": 124,
+							"texid": 5
+						}
+					],
 					"name": "body",
 					"polys": 1446,
 					"verts": 733
@@ -14,11 +40,39 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 86,
+							"texid": 6
+						}, 
+						{
+							"polys": 28,
+							"texid": 4
+						}
+					],
 					"name": "helmet",
 					"polys": 114,
 					"verts": 59
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 86,
+							"texid": 6
+						}, 
+						{
+							"polys": 28,
+							"texid": 4
+						}, 
+						{
+							"polys": 14,
+							"texid": 7
+						}, 
+						{
+							"polys": 176,
+							"texid": 8
+						}
+					],
 					"name": "gasmask",
 					"polys": 304,
 					"verts": 188

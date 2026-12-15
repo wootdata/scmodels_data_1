@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 140,
+							"texid": 0
+						}, 
+						{
+							"polys": 208,
+							"texid": 1
+						}, 
+						{
+							"polys": 80,
+							"texid": 2
+						}, 
+						{
+							"polys": 304,
+							"texid": 3
+						}, 
+						{
+							"polys": 75,
+							"texid": 4
+						}, 
+						{
+							"polys": 331,
+							"texid": 5
+						}, 
+						{
+							"polys": 222,
+							"texid": 6
+						}
+					],
 					"name": "sephiroth",
 					"polys": 1360,
 					"verts": 718

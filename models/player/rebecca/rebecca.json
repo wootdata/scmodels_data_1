@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 361,
+							"texid": 0
+						}, 
+						{
+							"polys": 124,
+							"texid": 1
+						}, 
+						{
+							"polys": 245,
+							"texid": 2
+						}, 
+						{
+							"polys": 126,
+							"texid": 3
+						}, 
+						{
+							"polys": 390,
+							"texid": 4
+						}, 
+						{
+							"polys": 160,
+							"texid": 5
+						}
+					],
 					"name": "cuerposm",
 					"polys": 1406,
 					"verts": 953
@@ -35,6 +61,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1619,
+							"texid": 6
+						}, 
+						{
+							"polys": 380,
+							"texid": 7
+						}
+					],
 					"name": "smpie",
 					"polys": 1999,
 					"verts": 1410
@@ -45,6 +81,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1440,
+							"texid": 8
+						}, 
+						{
+							"polys": 1366,
+							"texid": 9
+						}
+					],
 					"name": "cabeza",
 					"polys": 2806,
 					"verts": 1943

@@ -25,6 +25,60 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 82,
+							"texid": 0
+						}, 
+						{
+							"polys": 22,
+							"texid": 1
+						}, 
+						{
+							"polys": 78,
+							"texid": 2
+						}, 
+						{
+							"polys": 33,
+							"texid": 3
+						}, 
+						{
+							"polys": 19,
+							"texid": 4
+						}, 
+						{
+							"polys": 32,
+							"texid": 5
+						}, 
+						{
+							"polys": 40,
+							"texid": 6
+						}, 
+						{
+							"polys": 25,
+							"texid": 7
+						}, 
+						{
+							"polys": 22,
+							"texid": 8
+						}, 
+						{
+							"polys": 25,
+							"texid": 9
+						}, 
+						{
+							"polys": 54,
+							"texid": 10
+						}, 
+						{
+							"polys": 6,
+							"texid": 11
+						}, 
+						{
+							"polys": 25,
+							"texid": 12
+						}
+					],
 					"name": "Body_Civilian",
 					"polys": 463,
 					"verts": 238
@@ -35,6 +89,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 36,
+							"texid": 13
+						}, 
+						{
+							"polys": 82,
+							"texid": 14
+						}, 
+						{
+							"polys": 12,
+							"texid": 15
+						}, 
+						{
+							"polys": 11,
+							"texid": 16
+						}, 
+						{
+							"polys": 12,
+							"texid": 17
+						}
+					],
 					"name": "player_template_biped(Gordon_Head)1",
 					"polys": 153,
 					"verts": 92

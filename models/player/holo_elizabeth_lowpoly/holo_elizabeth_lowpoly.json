@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 709,
+							"texid": 0
+						}
+					],
 					"name": "Elizabeth",
 					"polys": 709,
 					"verts": 343

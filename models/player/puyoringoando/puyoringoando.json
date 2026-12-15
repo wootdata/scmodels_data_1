@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2148,
+							"texid": 0
+						}
+					],
 					"name": "Ringo",
 					"polys": 2148,
 					"verts": 1203

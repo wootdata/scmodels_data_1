@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1548,
+							"texid": 0
+						}, 
+						{
+							"polys": 938,
+							"texid": 1
+						}
+					],
 					"name": "pies",
 					"polys": 2486,
 					"verts": 1502
@@ -30,6 +40,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 226,
+							"texid": 1
+						}, 
+						{
+							"polys": 1146,
+							"texid": 2
+						}, 
+						{
+							"polys": 390,
+							"texid": 3
+						}, 
+						{
+							"polys": 436,
+							"texid": 4
+						}
+					],
 					"name": "torso",
 					"polys": 2198,
 					"verts": 1250
@@ -40,6 +68,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3408,
+							"texid": 5
+						}
+					],
 					"name": "head",
 					"polys": 3408,
 					"verts": 1756
@@ -50,6 +84,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 630,
+							"texid": 5
+						}, 
+						{
+							"polys": 198,
+							"texid": 6
+						}
+					],
 					"name": "face",
 					"polys": 828,
 					"verts": 467
@@ -60,6 +104,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 788,
+							"texid": 7
+						}, 
+						{
+							"polys": 530,
+							"texid": 4
+						}
+					],
 					"name": "zancj",
 					"polys": 1318,
 					"verts": 910
@@ -70,6 +124,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 206,
+							"texid": 1
+						}, 
+						{
+							"polys": 1184,
+							"texid": 8
+						}
+					],
 					"name": "hand",
 					"polys": 1390,
 					"verts": 737

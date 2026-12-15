@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 117,
+							"texid": 0
+						}, 
+						{
+							"polys": 343,
+							"texid": 1
+						}
+					],
 					"name": "goose2",
 					"polys": 460,
 					"verts": 242
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2196,
+							"texid": 1
+						}
+					],
 					"name": "wing_L2",
 					"polys": 2196,
 					"verts": 1100
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2196,
+							"texid": 1
+						}
+					],
 					"name": "wing_R2",
 					"polys": 2196,
 					"verts": 1100

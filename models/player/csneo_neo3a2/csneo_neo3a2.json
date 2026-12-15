@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2153,
+							"texid": 0
+						}
+					],
 					"name": "bd_nm_c1",
 					"polys": 2153,
 					"verts": 1094
@@ -35,11 +41,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 366,
+							"texid": 1
+						}
+					],
 					"name": "defuse_m",
 					"polys": 366,
 					"verts": 213

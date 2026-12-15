@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 660,
+							"texid": 0
+						}
+					],
 					"name": "mask",
 					"polys": 660,
 					"verts": 224
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 790,
+							"texid": 0
+						}
+					],
 					"name": "body",
 					"polys": 790,
 					"verts": 401
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2012,
+							"texid": 0
+						}
+					],
 					"name": "cloak",
 					"polys": 2012,
 					"verts": 674

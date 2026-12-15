@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 454,
+							"texid": 0
+						}, 
+						{
+							"polys": 800,
+							"texid": 1
+						}, 
+						{
+							"polys": 22,
+							"texid": 2
+						}
+					],
 					"name": "Red_HEV_female_legs_reference",
 					"polys": 1276,
 					"verts": 651
@@ -30,6 +44,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 484,
+							"texid": 0
+						}, 
+						{
+							"polys": 46,
+							"texid": 1
+						}, 
+						{
+							"polys": 143,
+							"texid": 2
+						}, 
+						{
+							"polys": 986,
+							"texid": 3
+						}, 
+						{
+							"polys": 488,
+							"texid": 4
+						}, 
+						{
+							"polys": 70,
+							"texid": 5
+						}, 
+						{
+							"polys": 324,
+							"texid": 6
+						}, 
+						{
+							"polys": 329,
+							"texid": 7
+						}
+					],
 					"name": "Red_HEV_female_torso_reference",
 					"polys": 2870,
 					"verts": 1458
@@ -40,6 +88,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 332,
+							"texid": 8
+						}, 
+						{
+							"polys": 440,
+							"texid": 9
+						}
+					],
 					"name": "HEV_Colette_head_reference",
 					"polys": 772,
 					"verts": 421

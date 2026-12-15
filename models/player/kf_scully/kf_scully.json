@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1887,
+							"texid": 0
+						}
+					],
 					"name": "13",
 					"polys": 1887,
 					"verts": 1041
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2202,
+							"texid": 0
+						}
+					],
 					"name": "12",
 					"polys": 2202,
 					"verts": 1234
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1888,
+							"texid": 0
+						}
+					],
 					"name": "11",
 					"polys": 1888,
 					"verts": 1055

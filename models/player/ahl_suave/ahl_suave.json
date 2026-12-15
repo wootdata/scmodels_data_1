@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 682,
+							"texid": 0
+						}, 
+						{
+							"polys": 346,
+							"texid": 1
+						}, 
+						{
+							"polys": 402,
+							"texid": 2
+						}, 
+						{
+							"polys": 112,
+							"texid": 3
+						}
+					],
 					"name": "suave",
 					"polys": 1542,
 					"verts": 773

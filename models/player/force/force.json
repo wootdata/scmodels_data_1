@@ -25,6 +25,52 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 215,
+							"texid": 0
+						}, 
+						{
+							"polys": 202,
+							"texid": 1
+						}, 
+						{
+							"polys": 128,
+							"texid": 2
+						}, 
+						{
+							"polys": 332,
+							"texid": 3
+						}, 
+						{
+							"polys": 26,
+							"texid": 4
+						}, 
+						{
+							"polys": 26,
+							"texid": 5
+						}, 
+						{
+							"polys": 695,
+							"texid": 6
+						}, 
+						{
+							"polys": 484,
+							"texid": 7
+						}, 
+						{
+							"polys": 22,
+							"texid": 8
+						}, 
+						{
+							"polys": 218,
+							"texid": 9
+						}, 
+						{
+							"polys": 284,
+							"texid": 10
+						}
+					],
 					"name": "force",
 					"polys": 2632,
 					"verts": 1423

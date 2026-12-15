@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3018,
+							"texid": 0
+						}
+					],
 					"name": "mordekaiser",
 					"polys": 3018,
 					"verts": 1658
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 564,
+							"texid": 0
+						}
+					],
 					"name": "1hacha",
 					"polys": 564,
 					"verts": 328

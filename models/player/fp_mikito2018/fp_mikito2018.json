@@ -4,6 +4,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 807,
+							"texid": 0
+						}, 
+						{
+							"polys": 29,
+							"texid": 1
+						}, 
+						{
+							"polys": 439,
+							"texid": 2
+						}, 
+						{
+							"polys": 227,
+							"texid": 3
+						}
+					],
 					"name": "VASHWORK",
 					"polys": 1502,
 					"verts": 811
@@ -14,6 +32,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 96,
+							"texid": 4
+						}
+					],
 					"name": "espada",
 					"polys": 96,
 					"verts": 48

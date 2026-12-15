@@ -4,6 +4,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 310,
+							"texid": 0
+						}, 
+						{
+							"polys": 211,
+							"texid": 1
+						}
+					],
 					"name": "gman_reference",
 					"polys": 521,
 					"verts": 276

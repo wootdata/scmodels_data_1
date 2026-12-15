@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1108,
+							"texid": 0
+						}
+					],
 					"name": "huesos1",
 					"polys": 1108,
 					"verts": 640
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2832,
+							"texid": 1
+						}
+					],
 					"name": "otro",
 					"polys": 2832,
 					"verts": 1528
@@ -45,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 620,
+							"texid": 1
+						}, 
+						{
+							"polys": 1888,
+							"texid": 2
+						}
+					],
 					"name": "MANOS",
 					"polys": 2508,
 					"verts": 1388
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1172,
+							"texid": 0
+						}
+					],
 					"name": "huesos2",
 					"polys": 1172,
 					"verts": 637
@@ -65,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 664,
+							"texid": 0
+						}
+					],
 					"name": "huesos3",
 					"polys": 664,
 					"verts": 378
@@ -75,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2848,
+							"texid": 3
+						}
+					],
 					"name": "parte1",
 					"polys": 2848,
 					"verts": 1439
@@ -85,6 +125,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3065,
+							"texid": 4
+						}
+					],
 					"name": "HEAD",
 					"polys": 3065,
 					"verts": 1637
@@ -95,6 +141,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2100,
+							"texid": 3
+						}, 
+						{
+							"polys": 1659,
+							"texid": 2
+						}
+					],
 					"name": "parte2",
 					"polys": 3759,
 					"verts": 1959
@@ -105,6 +161,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1348,
+							"texid": 4
+						}
+					],
 					"name": "BOCA",
 					"polys": 1348,
 					"verts": 752
@@ -115,6 +177,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1880,
+							"texid": 5
+						}, 
+						{
+							"polys": 518,
+							"texid": 3
+						}, 
+						{
+							"polys": 168,
+							"texid": 0
+						}
+					],
 					"name": "legs",
 					"polys": 2566,
 					"verts": 1296
@@ -125,6 +201,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 448,
+							"texid": 6
+						}, 
+						{
+							"polys": 1160,
+							"texid": 7
+						}, 
+						{
+							"polys": 448,
+							"texid": 8
+						}, 
+						{
+							"polys": 1540,
+							"texid": 1
+						}
+					],
 					"name": "DIENTES",
 					"polys": 3596,
 					"verts": 1948

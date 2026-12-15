@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 545,
+							"texid": 0
+						}, 
+						{
+							"polys": 516,
+							"texid": 1
+						}, 
+						{
+							"polys": 52,
+							"texid": 2
+						}, 
+						{
+							"polys": 426,
+							"texid": 3
+						}, 
+						{
+							"polys": 96,
+							"texid": 4
+						}, 
+						{
+							"polys": 54,
+							"texid": 5
+						}, 
+						{
+							"polys": 726,
+							"texid": 6
+						}, 
+						{
+							"polys": 411,
+							"texid": 7
+						}
+					],
 					"name": "moldybread_BODY",
 					"polys": 2826,
 					"verts": 1522
@@ -35,6 +69,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 364,
+							"texid": 8
+						}, 
+						{
+							"polys": 5,
+							"texid": 9
+						}, 
+						{
+							"polys": 224,
+							"texid": 10
+						}, 
+						{
+							"polys": 91,
+							"texid": 11
+						}, 
+						{
+							"polys": 100,
+							"texid": 12
+						}, 
+						{
+							"polys": 94,
+							"texid": 13
+						}, 
+						{
+							"polys": 316,
+							"texid": 14
+						}, 
+						{
+							"polys": 89,
+							"texid": 15
+						}
+					],
 					"name": "moldybread_HEAD",
 					"polys": 1283,
 					"verts": 747
@@ -45,6 +113,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 206,
+							"texid": 16
+						}
+					],
 					"name": "moldybread_BACK",
 					"polys": 206,
 					"verts": 70

@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 486,
+							"texid": 0
+						}, 
+						{
+							"polys": 292,
+							"texid": 1
+						}, 
+						{
+							"polys": 430,
+							"texid": 2
+						}
+					],
 					"name": "ps_medium",
 					"polys": 1208,
 					"verts": 612

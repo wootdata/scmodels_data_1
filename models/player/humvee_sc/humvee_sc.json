@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 991,
+							"texid": 0
+						}
+					],
 					"name": "reference",
 					"polys": 991,
 					"verts": 572

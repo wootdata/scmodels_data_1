@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 440,
+							"texid": 0
+						}, 
+						{
+							"polys": 1342,
+							"texid": 1
+						}, 
+						{
+							"polys": 1116,
+							"texid": 2
+						}
+					],
 					"name": "Body",
 					"polys": 2898,
 					"verts": 1480
@@ -30,6 +44,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3183,
+							"texid": 3
+						}
+					],
 					"name": "hair_1",
 					"polys": 3183,
 					"verts": 1681
@@ -40,6 +60,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3390,
+							"texid": 3
+						}
+					],
 					"name": "hair_2",
 					"polys": 3390,
 					"verts": 1779
@@ -50,6 +76,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 240,
+							"texid": 4
+						}, 
+						{
+							"polys": 240,
+							"texid": 5
+						}
+					],
 					"name": "3_3",
 					"polys": 480,
 					"verts": 258
@@ -60,6 +96,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2087,
+							"texid": 6
+						}
+					],
 					"name": "head_4",
 					"polys": 2087,
 					"verts": 1147
@@ -70,6 +112,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2631,
+							"texid": 6
+						}
+					],
 					"name": "head_5",
 					"polys": 2631,
 					"verts": 1421
@@ -80,6 +128,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1336,
+							"texid": 0
+						}
+					],
 					"name": "OP2",
 					"polys": 1336,
 					"verts": 407
@@ -90,6 +144,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 240,
+							"texid": 7
+						}
+					],
 					"name": "sk1",
 					"polys": 240,
 					"verts": 78
@@ -100,6 +160,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 184,
+							"texid": 0
+						}
+					],
 					"name": "sk2_2",
 					"polys": 184,
 					"verts": 62

@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2584,
+							"texid": 0
+						}
+					],
 					"name": "mgf_karen_kujo_karen_eyes",
 					"polys": 2584,
 					"verts": 1332
@@ -14,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2235,
+							"texid": 1
+						}
+					],
 					"name": "mgf_karen_kujo_karen_hair",
 					"polys": 2235,
 					"verts": 1139
@@ -24,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2460,
+							"texid": 1
+						}
+					],
 					"name": "mgf_karen_kujo_karen_head",
 					"polys": 2460,
 					"verts": 1276
@@ -34,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 576,
+							"texid": 2
+						}
+					],
 					"name": "mgf_karen_kujo_karen_xwx",
 					"polys": 576,
 					"verts": 233
@@ -44,6 +68,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 116,
+							"texid": 1
+						}
+					],
 					"name": "bits",
 					"polys": 116,
 					"verts": 62
@@ -54,6 +84,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 56,
+							"texid": 3
+						}, 
+						{
+							"polys": 48,
+							"texid": 4
+						}, 
+						{
+							"polys": 142,
+							"texid": 1
+						}
+					],
 					"name": "mgf_karen_kujo_dlc_bowclip",
 					"polys": 246,
 					"verts": 141
@@ -64,6 +108,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2008,
+							"texid": 1
+						}
+					],
 					"name": "mgf_karen_kujo_dlc_hands",
 					"polys": 2008,
 					"verts": 1016
@@ -74,6 +124,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1770,
+							"texid": 1
+						}
+					],
 					"name": "mgf_karen_kujo_dlc_legs",
 					"polys": 1770,
 					"verts": 900
@@ -84,6 +140,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 594,
+							"texid": 1
+						}
+					],
 					"name": "mgf_karen_kujo_dlc_shorts",
 					"polys": 594,
 					"verts": 322
@@ -94,6 +156,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1238,
+							"texid": 1
+						}
+					],
 					"name": "mgf_karen_kujo_dlc_upper",
 					"polys": 1238,
 					"verts": 649

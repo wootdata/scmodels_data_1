@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 736,
+							"texid": 0
+						}, 
+						{
+							"polys": 1135,
+							"texid": 1
+						}, 
+						{
+							"polys": 40,
+							"texid": 2
+						}, 
+						{
+							"polys": 156,
+							"texid": 3
+						}, 
+						{
+							"polys": 662,
+							"texid": 4
+						}, 
+						{
+							"polys": 11,
+							"texid": 5
+						}, 
+						{
+							"polys": 30,
+							"texid": 6
+						}
+					],
 					"name": "head_max_helmeted",
 					"polys": 2770,
 					"verts": 1439

@@ -20,6 +20,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 334,
+							"texid": 0
+						}, 
+						{
+							"polys": 192,
+							"texid": 1
+						}, 
+						{
+							"polys": 96,
+							"texid": 2
+						}, 
+						{
+							"polys": 344,
+							"texid": 3
+						}, 
+						{
+							"polys": 88,
+							"texid": 4
+						}, 
+						{
+							"polys": 395,
+							"texid": 5
+						}, 
+						{
+							"polys": 108,
+							"texid": 6
+						}, 
+						{
+							"polys": 139,
+							"texid": 7
+						}
+					],
 					"name": "sequence",
 					"polys": 1696,
 					"verts": 913

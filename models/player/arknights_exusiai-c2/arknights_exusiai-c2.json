@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2329,
+							"texid": 0
+						}, 
+						{
+							"polys": 985,
+							"texid": 1
+						}
+					],
 					"name": "body",
 					"polys": 3314,
 					"verts": 1677
@@ -35,6 +45,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 370,
+							"texid": 0
+						}, 
+						{
+							"polys": 1899,
+							"texid": 2
+						}, 
+						{
+							"polys": 742,
+							"texid": 3
+						}
+					],
 					"name": "head",
 					"polys": 3011,
 					"verts": 1683
@@ -45,6 +69,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 902,
+							"texid": 4
+						}, 
+						{
+							"polys": 320,
+							"texid": 5
+						}, 
+						{
+							"polys": 574,
+							"texid": 6
+						}
+					],
 					"name": "body1",
 					"polys": 1796,
 					"verts": 953
@@ -55,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1512,
+							"texid": 7
+						}
+					],
 					"name": "body2",
 					"polys": 1512,
 					"verts": 784
@@ -65,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 257,
+							"texid": 2
+						}
+					],
 					"name": "mimi",
 					"polys": 257,
 					"verts": 146
@@ -75,6 +125,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 640,
+							"texid": 5
+						}
+					],
 					"name": "skirt",
 					"polys": 640,
 					"verts": 384
@@ -85,6 +141,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 72,
+							"texid": 8
+						}
+					],
 					"name": "halo",
 					"polys": 72,
 					"verts": 36
@@ -95,6 +157,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1734,
+							"texid": 9
+						}
+					],
 					"name": "hair2",
 					"polys": 1734,
 					"verts": 972
@@ -105,6 +173,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2000,
+							"texid": 9
+						}
+					],
 					"name": "hair1",
 					"polys": 2000,
 					"verts": 1027
@@ -115,6 +189,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1412,
+							"texid": 10
+						}
+					],
 					"name": "boots",
 					"polys": 1412,
 					"verts": 858

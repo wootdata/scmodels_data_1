@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 960,
+							"texid": 0
+						}
+					],
 					"name": "discoball_ref",
 					"polys": 960,
 					"verts": 482

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 704,
+							"texid": 0
+						}
+					],
 					"name": "Cipriani_BODY2",
 					"polys": 704,
 					"verts": 361
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 768,
+							"texid": 1
+						}
+					],
 					"name": "Cipriani_BODY",
 					"polys": 768,
 					"verts": 397

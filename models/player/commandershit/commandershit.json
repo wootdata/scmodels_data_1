@@ -10,6 +10,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 197,
+							"texid": 0
+						}, 
+						{
+							"polys": 56,
+							"texid": 1
+						}, 
+						{
+							"polys": 101,
+							"texid": 2
+						}, 
+						{
+							"polys": 211,
+							"texid": 3
+						}, 
+						{
+							"polys": 44,
+							"texid": 4
+						}
+					],
 					"name": "intro_commander",
 					"polys": 609,
 					"verts": 337

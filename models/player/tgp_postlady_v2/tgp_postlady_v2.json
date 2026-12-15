@@ -20,11 +20,23 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 916,
+							"texid": 0
+						}
+					],
 					"name": "tg_ref",
 					"polys": 916,
 					"verts": 497
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 916,
+							"texid": 0
+						}
+					],
 					"name": "tg_ref",
 					"polys": 916,
 					"verts": 497

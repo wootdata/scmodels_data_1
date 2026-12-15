@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1057,
+							"texid": 0
+						}, 
+						{
+							"polys": 54,
+							"texid": 1
+						}
+					],
 					"name": "body1",
 					"polys": 1111,
 					"verts": 607
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 76,
+							"texid": 2
+						}
+					],
 					"name": "body2",
 					"polys": 76,
 					"verts": 66
@@ -45,6 +61,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 11,
+							"texid": 3
+						}, 
+						{
+							"polys": 11,
+							"texid": 4
+						}
+					],
 					"name": "visor",
 					"polys": 22,
 					"verts": 12
@@ -55,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 18,
+							"texid": 5
+						}
+					],
 					"name": "lights",
 					"polys": 18,
 					"verts": 36

@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 696,
+							"texid": 0
+						}, 
+						{
+							"polys": 514,
+							"texid": 1
+						}, 
+						{
+							"polys": 790,
+							"texid": 2
+						}
+					],
 					"name": "riku_body",
 					"polys": 2000,
 					"verts": 1025
@@ -35,6 +49,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 386,
+							"texid": 2
+						}, 
+						{
+							"polys": 1717,
+							"texid": 3
+						}, 
+						{
+							"polys": 613,
+							"texid": 4
+						}
+					],
 					"name": "riku_head",
 					"polys": 2716,
 					"verts": 1356

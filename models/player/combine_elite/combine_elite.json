@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 27,
+							"texid": 0
+						}, 
+						{
+							"polys": 416,
+							"texid": 1
+						}, 
+						{
+							"polys": 140,
+							"texid": 2
+						}, 
+						{
+							"polys": 428,
+							"texid": 3
+						}
+					],
 					"name": "Elite_Legs",
 					"polys": 1011,
 					"verts": 499
@@ -35,6 +53,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 540,
+							"texid": 0
+						}, 
+						{
+							"polys": 52,
+							"texid": 4
+						}, 
+						{
+							"polys": 582,
+							"texid": 2
+						}, 
+						{
+							"polys": 979,
+							"texid": 3
+						}, 
+						{
+							"polys": 282,
+							"texid": 5
+						}
+					],
 					"name": "Elite_Top",
 					"polys": 2435,
 					"verts": 1224
@@ -45,6 +85,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1201,
+							"texid": 6
+						}, 
+						{
+							"polys": 744,
+							"texid": 2
+						}, 
+						{
+							"polys": 267,
+							"texid": 3
+						}
+					],
 					"name": "Elite_Head",
 					"polys": 2212,
 					"verts": 1115

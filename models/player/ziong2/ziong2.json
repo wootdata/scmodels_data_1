@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 96,
+							"texid": 0
+						}, 
+						{
+							"polys": 304,
+							"texid": 1
+						}, 
+						{
+							"polys": 222,
+							"texid": 2
+						}, 
+						{
+							"polys": 210,
+							"texid": 3
+						}
+					],
 					"name": "Z Genya2",
 					"polys": 832,
 					"verts": 544

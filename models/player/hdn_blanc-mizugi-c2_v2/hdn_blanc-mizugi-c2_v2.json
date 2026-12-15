@@ -4,6 +4,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1012,
+							"texid": 0
+						}, 
+						{
+							"polys": 122,
+							"texid": 1
+						}, 
+						{
+							"polys": 412,
+							"texid": 2
+						}, 
+						{
+							"polys": 122,
+							"texid": 3
+						}, 
+						{
+							"polys": 436,
+							"texid": 4
+						}, 
+						{
+							"polys": 412,
+							"texid": 5
+						}, 
+						{
+							"polys": 290,
+							"texid": 6
+						}, 
+						{
+							"polys": 580,
+							"texid": 7
+						}
+					],
 					"name": "head-blanc_mizu",
 					"polys": 3386,
 					"verts": 1757
@@ -14,6 +48,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3448,
+							"texid": 8
+						}
+					],
 					"name": "body-blanc_mizu",
 					"polys": 3448,
 					"verts": 1741
@@ -24,6 +64,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2048,
+							"texid": 8
+						}
+					],
 					"name": "body1-blanc_mizu",
 					"polys": 2048,
 					"verts": 653
@@ -34,6 +80,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3246,
+							"texid": 8
+						}
+					],
 					"name": "body2-blanc_mizu",
 					"polys": 3246,
 					"verts": 1643
@@ -44,6 +96,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3191,
+							"texid": 9
+						}
+					],
 					"name": "Hair-blanc_mizu",
 					"polys": 3191,
 					"verts": 1612
@@ -54,6 +112,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 360,
+							"texid": 10
+						}
+					],
 					"name": "acce-blanc_mizu",
 					"polys": 360,
 					"verts": 284
@@ -64,6 +128,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2904,
+							"texid": 8
+						}
+					],
 					"name": "acce2-blanc_mizu",
 					"polys": 2904,
 					"verts": 1492

@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 28,
+							"texid": 0
+						}, 
+						{
+							"polys": 1330,
+							"texid": 1
+						}, 
+						{
+							"polys": 442,
+							"texid": 2
+						}, 
+						{
+							"polys": 322,
+							"texid": 3
+						}, 
+						{
+							"polys": 182,
+							"texid": 4
+						}, 
+						{
+							"polys": 38,
+							"texid": 5
+						}
+					],
 					"name": "ryu_legs",
 					"polys": 2342,
 					"verts": 1202
@@ -35,6 +61,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 238,
+							"texid": 6
+						}, 
+						{
+							"polys": 842,
+							"texid": 7
+						}, 
+						{
+							"polys": 80,
+							"texid": 8
+						}, 
+						{
+							"polys": 1948,
+							"texid": 9
+						}, 
+						{
+							"polys": 72,
+							"texid": 10
+						}
+					],
 					"name": "ryu_weps",
 					"polys": 3180,
 					"verts": 1637
@@ -45,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3556,
+							"texid": 10
+						}
+					],
 					"name": "ryu_belts",
 					"polys": 3556,
 					"verts": 1956
@@ -55,6 +109,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1374,
+							"texid": 6
+						}, 
+						{
+							"polys": 718,
+							"texid": 11
+						}, 
+						{
+							"polys": 106,
+							"texid": 12
+						}, 
+						{
+							"polys": 204,
+							"texid": 13
+						}, 
+						{
+							"polys": 368,
+							"texid": 14
+						}, 
+						{
+							"polys": 352,
+							"texid": 15
+						}
+					],
 					"name": "ryu_head",
 					"polys": 3122,
 					"verts": 1684
@@ -65,6 +145,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 10,
+							"texid": 0
+						}, 
+						{
+							"polys": 1326,
+							"texid": 16
+						}, 
+						{
+							"polys": 222,
+							"texid": 17
+						}, 
+						{
+							"polys": 88,
+							"texid": 18
+						}, 
+						{
+							"polys": 158,
+							"texid": 19
+						}, 
+						{
+							"polys": 72,
+							"texid": 20
+						}, 
+						{
+							"polys": 64,
+							"texid": 21
+						}, 
+						{
+							"polys": 264,
+							"texid": 22
+						}
+					],
 					"name": "ryu_torso",
 					"polys": 2204,
 					"verts": 1109
@@ -75,6 +189,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2656,
+							"texid": 11
+						}
+					],
 					"name": "ryu_skin",
 					"polys": 2656,
 					"verts": 1406
@@ -85,6 +205,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 310,
+							"texid": 6
+						}, 
+						{
+							"polys": 2088,
+							"texid": 10
+						}, 
+						{
+							"polys": 336,
+							"texid": 23
+						}, 
+						{
+							"polys": 148,
+							"texid": 24
+						}, 
+						{
+							"polys": 96,
+							"texid": 25
+						}
+					],
 					"name": "ryu_things",
 					"polys": 2978,
 					"verts": 1790
@@ -95,6 +237,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1004,
+							"texid": 6
+						}, 
+						{
+							"polys": 276,
+							"texid": 26
+						}, 
+						{
+							"polys": 342,
+							"texid": 0
+						}, 
+						{
+							"polys": 70,
+							"texid": 27
+						}, 
+						{
+							"polys": 58,
+							"texid": 28
+						}, 
+						{
+							"polys": 340,
+							"texid": 29
+						}
+					],
 					"name": "ryu_stuff",
 					"polys": 2090,
 					"verts": 1150
@@ -105,6 +273,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 484,
+							"texid": 30
+						}, 
+						{
+							"polys": 126,
+							"texid": 31
+						}, 
+						{
+							"polys": 1710,
+							"texid": 10
+						}
+					],
 					"name": "ryu_craps",
 					"polys": 2320,
 					"verts": 1324

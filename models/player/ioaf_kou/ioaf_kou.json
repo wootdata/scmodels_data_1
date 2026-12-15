@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 144,
+							"texid": 0
+						}, 
+						{
+							"polys": 628,
+							"texid": 1
+						}, 
+						{
+							"polys": 1880,
+							"texid": 2
+						}, 
+						{
+							"polys": 36,
+							"texid": 3
+						}
+					],
 					"name": "ak2angel_head",
 					"polys": 2688,
 					"verts": 1481
@@ -35,6 +53,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 196,
+							"texid": 4
+						}, 
+						{
+							"polys": 286,
+							"texid": 5
+						}, 
+						{
+							"polys": 168,
+							"texid": 6
+						}, 
+						{
+							"polys": 140,
+							"texid": 7
+						}, 
+						{
+							"polys": 184,
+							"texid": 8
+						}, 
+						{
+							"polys": 80,
+							"texid": 9
+						}
+					],
 					"name": "upper_black_gloves_uniform",
 					"polys": 1054,
 					"verts": 579
@@ -45,6 +89,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 180,
+							"texid": 10
+						}, 
+						{
+							"polys": 260,
+							"texid": 11
+						}, 
+						{
+							"polys": 208,
+							"texid": 12
+						}, 
+						{
+							"polys": 320,
+							"texid": 13
+						}, 
+						{
+							"polys": 1038,
+							"texid": 14
+						}
+					],
 					"name": "low_body_default",
 					"polys": 2006,
 					"verts": 1192
@@ -55,6 +121,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 755,
+							"texid": 15
+						}, 
+						{
+							"polys": 464,
+							"texid": 16
+						}, 
+						{
+							"polys": 304,
+							"texid": 17
+						}, 
+						{
+							"polys": 54,
+							"texid": 18
+						}
+					],
 					"name": "low_body_mp7_flashbang",
 					"polys": 1577,
 					"verts": 913
@@ -65,6 +149,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 108,
+							"texid": 18
+						}, 
+						{
+							"polys": 1104,
+							"texid": 19
+						}
+					],
 					"name": "equip_40mm",
 					"polys": 1212,
 					"verts": 624
@@ -75,6 +169,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 80,
+							"texid": 20
+						}
+					],
 					"name": "badge_greenteam",
 					"polys": 80,
 					"verts": 42

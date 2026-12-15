@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 495,
+							"texid": 0
+						}, 
+						{
+							"polys": 635,
+							"texid": 1
+						}
+					],
 					"name": "d_rebel_general",
 					"polys": 1130,
 					"verts": 598

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 964,
+							"texid": 0
+						}
+					],
 					"name": "HIM_LD",
 					"polys": 964,
 					"verts": 482
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 192,
+							"texid": 1
+						}
+					],
 					"name": "EYES_LD",
 					"polys": 192,
 					"verts": 100

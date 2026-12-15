@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1884,
+							"texid": 0
+						}
+					],
 					"name": "gman_reference",
 					"polys": 1884,
 					"verts": 1162
@@ -14,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1759,
+							"texid": 0
+						}
+					],
 					"name": "gman_reference2",
 					"polys": 1759,
 					"verts": 978
@@ -24,6 +36,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 48,
+							"texid": 0
+						}, 
+						{
+							"polys": 48,
+							"texid": 1
+						}
+					],
 					"name": "gman_reference3",
 					"polys": 96,
 					"verts": 72

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2780,
+							"texid": 0
+						}
+					],
 					"name": "Chen_ArmLegs_ref",
 					"polys": 2780,
 					"verts": 1440
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 48,
+							"texid": 1
+						}, 
+						{
+							"polys": 3356,
+							"texid": 2
+						}
+					],
 					"name": "Chen_Head_ref",
 					"polys": 3404,
 					"verts": 1836
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2235,
+							"texid": 2
+						}
+					],
 					"name": "Chen_Hair_ref",
 					"polys": 2235,
 					"verts": 1246
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2720,
+							"texid": 3
+						}
+					],
 					"name": "Chen_DressTop_ref",
 					"polys": 2720,
 					"verts": 1399
@@ -65,6 +93,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1128,
+							"texid": 3
+						}, 
+						{
+							"polys": 132,
+							"texid": 0
+						}
+					],
 					"name": "Chen_DressBottom_ref",
 					"polys": 1260,
 					"verts": 678

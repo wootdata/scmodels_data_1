@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2041,
+							"texid": 0
+						}
+					],
 					"name": "bb",
 					"polys": 2041,
 					"verts": 921
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1746,
+							"texid": 0
+						}
+					],
 					"name": "hd",
 					"polys": 1746,
 					"verts": 950

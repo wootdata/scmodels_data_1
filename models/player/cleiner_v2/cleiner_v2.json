@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 18,
+							"texid": 0
+						}, 
+						{
+							"polys": 3193,
+							"texid": 1
+						}
+					],
 					"name": "Cleiner_body",
 					"polys": 3211,
 					"verts": 1640
@@ -30,6 +40,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 14,
+							"texid": 2
+						}, 
+						{
+							"polys": 153,
+							"texid": 3
+						}, 
+						{
+							"polys": 2286,
+							"texid": 0
+						}, 
+						{
+							"polys": 14,
+							"texid": 4
+						}, 
+						{
+							"polys": 348,
+							"texid": 5
+						}, 
+						{
+							"polys": 94,
+							"texid": 6
+						}, 
+						{
+							"polys": 98,
+							"texid": 1
+						}, 
+						{
+							"polys": 218,
+							"texid": 7
+						}
+					],
 					"name": "Cleiner_head",
 					"polys": 3225,
 					"verts": 1643

@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2804,
+							"texid": 0
+						}
+					],
 					"name": "atlas_ab",
 					"polys": 2804,
 					"verts": 1476
@@ -30,6 +36,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1104,
+							"texid": 1
+						}, 
+						{
+							"polys": 12,
+							"texid": 2
+						}, 
+						{
+							"polys": 60,
+							"texid": 3
+						}
+					],
 					"name": "atlas_ball",
 					"polys": 1176,
 					"verts": 598
@@ -40,6 +60,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2720,
+							"texid": 0
+						}
+					],
 					"name": "atlas_ar",
 					"polys": 2720,
 					"verts": 1444

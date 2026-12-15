@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 292,
+							"texid": 0
+						}
+					],
 					"name": "BA_Hikari_hikari_halo",
 					"polys": 292,
 					"verts": 146
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 292,
+							"texid": 1
+						}
+					],
 					"name": "BA_Hikari_out_hikari_halo",
 					"polys": 292,
 					"verts": 146
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1856,
+							"texid": 2
+						}
+					],
 					"name": "BA_Hikari_hikari_hair",
 					"polys": 1856,
 					"verts": 947
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1856,
+							"texid": 3
+						}
+					],
 					"name": "BA_Hikari_out_hikari_hair",
 					"polys": 1856,
 					"verts": 947
@@ -65,6 +89,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 156,
+							"texid": 4
+						}, 
+						{
+							"polys": 32,
+							"texid": 5
+						}, 
+						{
+							"polys": 644,
+							"texid": 6
+						}, 
+						{
+							"polys": 4,
+							"texid": 7
+						}
+					],
 					"name": "BA_Hikari_hikari_head",
 					"polys": 836,
 					"verts": 527
@@ -75,6 +117,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 432,
+							"texid": 8
+						}
+					],
 					"name": "BA_Hikari_out_hikari_head",
 					"polys": 432,
 					"verts": 251
@@ -85,6 +133,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2512,
+							"texid": 7
+						}, 
+						{
+							"polys": 32,
+							"texid": 6
+						}
+					],
 					"name": "BA_Hikari_hikari_body",
 					"polys": 2544,
 					"verts": 1452
@@ -95,6 +153,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2512,
+							"texid": 9
+						}, 
+						{
+							"polys": 32,
+							"texid": 8
+						}
+					],
 					"name": "BA_Hikari_out_hikari_body",
 					"polys": 2544,
 					"verts": 1452
@@ -105,6 +173,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1393,
+							"texid": 7
+						}
+					],
 					"name": "BA_Hikari_hikari_op",
 					"polys": 1393,
 					"verts": 873
@@ -115,6 +189,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1393,
+							"texid": 9
+						}
+					],
 					"name": "BA_Hikari_out_hikari_op",
 					"polys": 1393,
 					"verts": 873
@@ -125,6 +205,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1086,
+							"texid": 7
+						}
+					],
 					"name": "BA_Hikari_hikari_leg",
 					"polys": 1086,
 					"verts": 606
@@ -135,6 +221,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1086,
+							"texid": 9
+						}
+					],
 					"name": "BA_Hikari_out_hikari_leg",
 					"polys": 1086,
 					"verts": 606

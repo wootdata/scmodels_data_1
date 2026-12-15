@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 18,
+							"texid": 0
+						}, 
+						{
+							"polys": 197,
+							"texid": 1
+						}, 
+						{
+							"polys": 99,
+							"texid": 2
+						}, 
+						{
+							"polys": 655,
+							"texid": 3
+						}
+					],
 					"name": "ref_lara",
 					"polys": 969,
 					"verts": 505

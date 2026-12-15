@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 800,
+							"texid": 0
+						}, 
+						{
+							"polys": 22,
+							"texid": 1
+						}, 
+						{
+							"polys": 454,
+							"texid": 2
+						}
+					],
 					"name": "HEV_male_legs_reference",
 					"polys": 1276,
 					"verts": 651
@@ -35,6 +49,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 946,
+							"texid": 3
+						}, 
+						{
+							"polys": 488,
+							"texid": 4
+						}, 
+						{
+							"polys": 157,
+							"texid": 1
+						}, 
+						{
+							"polys": 484,
+							"texid": 2
+						}, 
+						{
+							"polys": 324,
+							"texid": 5
+						}, 
+						{
+							"polys": 46,
+							"texid": 0
+						}, 
+						{
+							"polys": 329,
+							"texid": 6
+						}, 
+						{
+							"polys": 2,
+							"texid": 7
+						}
+					],
 					"name": "HEV_male_torso3_reference",
 					"polys": 2776,
 					"verts": 1409
@@ -45,6 +93,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 186,
+							"texid": 6
+						}, 
+						{
+							"polys": 56,
+							"texid": 8
+						}, 
+						{
+							"polys": 154,
+							"texid": 9
+						}, 
+						{
+							"polys": 25,
+							"texid": 10
+						}, 
+						{
+							"polys": 35,
+							"texid": 11
+						}, 
+						{
+							"polys": 20,
+							"texid": 12
+						}, 
+						{
+							"polys": 20,
+							"texid": 3
+						}
+					],
 					"name": "HEV_helmet2_head_reference",
 					"polys": 496,
 					"verts": 270
@@ -55,6 +133,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 38,
+							"texid": 13
+						}, 
+						{
+							"polys": 62,
+							"texid": 14
+						}, 
+						{
+							"polys": 224,
+							"texid": 15
+						}
+					],
 					"name": "barney_belt",
 					"polys": 324,
 					"verts": 186

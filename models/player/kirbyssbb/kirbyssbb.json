@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 36,
+							"texid": 0
+						}
+					],
 					"name": "Black",
 					"polys": 36,
 					"verts": 19
@@ -30,6 +36,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1896,
+							"texid": 1
+						}, 
+						{
+							"polys": 640,
+							"texid": 2
+						}, 
+						{
+							"polys": 12,
+							"texid": 3
+						}
+					],
 					"name": "BrawlKirbo",
 					"polys": 2548,
 					"verts": 1297

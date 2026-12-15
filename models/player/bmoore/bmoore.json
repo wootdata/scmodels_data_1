@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 123,
+							"texid": 0
+						}, 
+						{
+							"polys": 602,
+							"texid": 1
+						}, 
+						{
+							"polys": 428,
+							"texid": 2
+						}, 
+						{
+							"polys": 30,
+							"texid": 3
+						}, 
+						{
+							"polys": 251,
+							"texid": 4
+						}
+					],
 					"name": "hit_massn_body",
 					"polys": 1434,
 					"verts": 776
@@ -35,6 +57,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 279,
+							"texid": 5
+						}, 
+						{
+							"polys": 44,
+							"texid": 6
+						}, 
+						{
+							"polys": 8,
+							"texid": 7
+						}, 
+						{
+							"polys": 178,
+							"texid": 8
+						}, 
+						{
+							"polys": 118,
+							"texid": 9
+						}, 
+						{
+							"polys": 28,
+							"texid": 10
+						}
+					],
 					"name": "hit_massn_head3",
 					"polys": 655,
 					"verts": 390

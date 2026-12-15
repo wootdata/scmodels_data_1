@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2316,
+							"texid": 0
+						}
+					],
 					"name": "manos",
 					"polys": 2316,
 					"verts": 1162
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2030,
+							"texid": 1
+						}
+					],
 					"name": "upper",
 					"polys": 2030,
 					"verts": 1093
@@ -45,6 +57,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 120,
+							"texid": 2
+						}, 
+						{
+							"polys": 564,
+							"texid": 3
+						}, 
+						{
+							"polys": 1372,
+							"texid": 4
+						}, 
+						{
+							"polys": 616,
+							"texid": 5
+						}
+					],
 					"name": "cabeza",
 					"polys": 2672,
 					"verts": 1388
@@ -55,6 +85,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2832,
+							"texid": 6
+						}
+					],
 					"name": "peto",
 					"polys": 2832,
 					"verts": 1482
@@ -65,6 +101,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1102,
+							"texid": 7
+						}, 
+						{
+							"polys": 1590,
+							"texid": 8
+						}
+					],
 					"name": "lower",
 					"polys": 2692,
 					"verts": 1374

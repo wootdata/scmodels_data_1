@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 356,
+							"texid": 0
+						}, 
+						{
+							"polys": 44,
+							"texid": 1
+						}, 
+						{
+							"polys": 70,
+							"texid": 2
+						}
+					],
 					"name": "cultist_body_ref",
 					"polys": 470,
 					"verts": 256
@@ -35,6 +49,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 99,
+							"texid": 0
+						}, 
+						{
+							"polys": 140,
+							"texid": 3
+						}
+					],
 					"name": "cultist_head3_ref",
 					"polys": 239,
 					"verts": 125

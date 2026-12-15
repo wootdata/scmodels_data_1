@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1096,
+							"texid": 0
+						}, 
+						{
+							"polys": 287,
+							"texid": 1
+						}
+					],
 					"name": "dante",
 					"polys": 1383,
 					"verts": 718

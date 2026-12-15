@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 58,
+							"texid": 0
+						}, 
+						{
+							"polys": 169,
+							"texid": 1
+						}, 
+						{
+							"polys": 96,
+							"texid": 2
+						}, 
+						{
+							"polys": 108,
+							"texid": 3
+						}, 
+						{
+							"polys": 180,
+							"texid": 4
+						}, 
+						{
+							"polys": 98,
+							"texid": 5
+						}, 
+						{
+							"polys": 87,
+							"texid": 6
+						}
+					],
 					"name": "PoliceGo",
 					"polys": 796,
 					"verts": 420

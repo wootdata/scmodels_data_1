@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 54,
+							"texid": 0
+						}, 
+						{
+							"polys": 376,
+							"texid": 1
+						}, 
+						{
+							"polys": 34,
+							"texid": 2
+						}, 
+						{
+							"polys": 24,
+							"texid": 3
+						}
+					],
 					"name": "made_by_minesettimi",
 					"polys": 488,
 					"verts": 281

@@ -20,6 +20,84 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 29,
+							"texid": 0
+						}, 
+						{
+							"polys": 78,
+							"texid": 1
+						}, 
+						{
+							"polys": 14,
+							"texid": 2
+						}, 
+						{
+							"polys": 19,
+							"texid": 3
+						}, 
+						{
+							"polys": 17,
+							"texid": 4
+						}, 
+						{
+							"polys": 24,
+							"texid": 5
+						}, 
+						{
+							"polys": 42,
+							"texid": 6
+						}, 
+						{
+							"polys": 9,
+							"texid": 7
+						}, 
+						{
+							"polys": 22,
+							"texid": 8
+						}, 
+						{
+							"polys": 20,
+							"texid": 9
+						}, 
+						{
+							"polys": 50,
+							"texid": 10
+						}, 
+						{
+							"polys": 254,
+							"texid": 11
+						}, 
+						{
+							"polys": 52,
+							"texid": 12
+						}, 
+						{
+							"polys": 22,
+							"texid": 13
+						}, 
+						{
+							"polys": 80,
+							"texid": 14
+						}, 
+						{
+							"polys": 27,
+							"texid": 15
+						}, 
+						{
+							"polys": 23,
+							"texid": 16
+						}, 
+						{
+							"polys": 40,
+							"texid": 17
+						}, 
+						{
+							"polys": 22,
+							"texid": 18
+						}
+					],
 					"name": "Zom3_Template_Biped(White_Suit)1",
 					"polys": 844,
 					"verts": 435

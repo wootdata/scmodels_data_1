@@ -20,11 +20,31 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 319,
+							"texid": 0
+						}, 
+						{
+							"polys": 6,
+							"texid": 1
+						}
+					],
 					"name": "DM_HELMET_Biped1",
 					"polys": 325,
 					"verts": 166
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 554,
+							"texid": 0
+						}, 
+						{
+							"polys": 10,
+							"texid": 1
+						}
+					],
 					"name": "Helmet_Hi-ResDM1",
 					"polys": 564,
 					"verts": 293

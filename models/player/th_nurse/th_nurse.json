@@ -25,6 +25,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 100,
+							"texid": 0
+						}, 
+						{
+							"polys": 111,
+							"texid": 1
+						}, 
+						{
+							"polys": 82,
+							"texid": 2
+						}, 
+						{
+							"polys": 71,
+							"texid": 3
+						}, 
+						{
+							"polys": 82,
+							"texid": 4
+						}, 
+						{
+							"polys": 25,
+							"texid": 5
+						}, 
+						{
+							"polys": 54,
+							"texid": 6
+						}, 
+						{
+							"polys": 6,
+							"texid": 7
+						}, 
+						{
+							"polys": 25,
+							"texid": 8
+						}, 
+						{
+							"polys": 130,
+							"texid": 9
+						}
+					],
 					"name": "nurse",
 					"polys": 686,
 					"verts": 345

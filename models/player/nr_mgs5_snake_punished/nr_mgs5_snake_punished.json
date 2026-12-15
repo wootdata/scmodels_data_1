@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1251,
+							"texid": 0
+						}
+					],
 					"name": "Snek_ArmR_Normal",
 					"polys": 1251,
 					"verts": 637
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3310,
+							"texid": 1
+						}
+					],
 					"name": "Snek_ArmL_Normal",
 					"polys": 3310,
 					"verts": 1701
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2914,
+							"texid": 2
+						}
+					],
 					"name": "Snek_Head_punished",
 					"polys": 2914,
 					"verts": 1478
@@ -55,6 +73,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 180,
+							"texid": 3
+						}, 
+						{
+							"polys": 133,
+							"texid": 4
+						}, 
+						{
+							"polys": 613,
+							"texid": 5
+						}, 
+						{
+							"polys": 474,
+							"texid": 6
+						}, 
+						{
+							"polys": 872,
+							"texid": 7
+						}, 
+						{
+							"polys": 48,
+							"texid": 8
+						}
+					],
 					"name": "Snek_Hair_punished",
 					"polys": 2320,
 					"verts": 1285
@@ -65,6 +109,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 954,
+							"texid": 9
+						}, 
+						{
+							"polys": 802,
+							"texid": 10
+						}, 
+						{
+							"polys": 292,
+							"texid": 11
+						}, 
+						{
+							"polys": 929,
+							"texid": 12
+						}
+					],
 					"name": "Snek_Body_Normal",
 					"polys": 2977,
 					"verts": 1545
@@ -75,6 +137,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 22,
+							"texid": 13
+						}, 
+						{
+							"polys": 1276,
+							"texid": 14
+						}
+					],
 					"name": "Snek_gear_Normal",
 					"polys": 1298,
 					"verts": 716

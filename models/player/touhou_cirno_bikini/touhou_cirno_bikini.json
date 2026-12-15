@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2088,
+							"texid": 0
+						}
+					],
 					"name": "touhou_cirno_bikini_s1",
 					"polys": 2088,
 					"verts": 1074
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1340,
+							"texid": 1
+						}
+					],
 					"name": "touhou_cirno_bikini_c3",
 					"polys": 1340,
 					"verts": 596

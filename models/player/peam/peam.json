@@ -20,11 +20,39 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 333,
+							"texid": 0
+						}, 
+						{
+							"polys": 265,
+							"texid": 1
+						}, 
+						{
+							"polys": 496,
+							"texid": 2
+						}
+					],
 					"name": "peam_ref4",
 					"polys": 1094,
 					"verts": 556
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 333,
+							"texid": 0
+						}, 
+						{
+							"polys": 265,
+							"texid": 1
+						}, 
+						{
+							"polys": 496,
+							"texid": 2
+						}
+					],
 					"name": "peam_ref4",
 					"polys": 1094,
 					"verts": 556

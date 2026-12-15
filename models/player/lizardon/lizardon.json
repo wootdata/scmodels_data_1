@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1070,
+							"texid": 0
+						}, 
+						{
+							"polys": 372,
+							"texid": 1
+						}, 
+						{
+							"polys": 285,
+							"texid": 2
+						}, 
+						{
+							"polys": 324,
+							"texid": 3
+						}, 
+						{
+							"polys": 80,
+							"texid": 4
+						}, 
+						{
+							"polys": 204,
+							"texid": 5
+						}
+					],
 					"name": "HEV_male_torso_reference",
 					"polys": 2335,
 					"verts": 1192
@@ -35,6 +61,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 286,
+							"texid": 6
+						}, 
+						{
+							"polys": 23,
+							"texid": 7
+						}, 
+						{
+							"polys": 22,
+							"texid": 8
+						}, 
+						{
+							"polys": 446,
+							"texid": 5
+						}
+					],
 					"name": "HEV_gordon_head_reference",
 					"polys": 777,
 					"verts": 342
@@ -45,6 +89,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1170,
+							"texid": 0
+						}, 
+						{
+							"polys": 636,
+							"texid": 1
+						}, 
+						{
+							"polys": 44,
+							"texid": 2
+						}, 
+						{
+							"polys": 22,
+							"texid": 6
+						}, 
+						{
+							"polys": 120,
+							"texid": 5
+						}
+					],
 					"name": "HEV_male_legs_reference",
 					"polys": 1992,
 					"verts": 1009

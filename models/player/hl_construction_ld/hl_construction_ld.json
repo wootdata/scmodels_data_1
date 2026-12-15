@@ -20,6 +20,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 396,
+							"texid": 0
+						}, 
+						{
+							"polys": 52,
+							"texid": 1
+						}, 
+						{
+							"polys": 24,
+							"texid": 2
+						}, 
+						{
+							"polys": 20,
+							"texid": 3
+						}, 
+						{
+							"polys": 30,
+							"texid": 4
+						}, 
+						{
+							"polys": 30,
+							"texid": 5
+						}, 
+						{
+							"polys": 8,
+							"texid": 6
+						}, 
+						{
+							"polys": 82,
+							"texid": 7
+						}
+					],
 					"name": "HL_Construction_Ref",
 					"polys": 642,
 					"verts": 297

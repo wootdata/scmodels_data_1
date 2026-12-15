@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2706,
+							"texid": 0
+						}
+					],
 					"name": "body",
 					"polys": 2706,
 					"verts": 1395
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2820,
+							"texid": 1
+						}
+					],
 					"name": "top1",
 					"polys": 2820,
 					"verts": 1427
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1452,
+							"texid": 1
+						}
+					],
 					"name": "top2",
 					"polys": 1452,
 					"verts": 836
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3268,
+							"texid": 2
+						}
+					],
 					"name": "hb_hair1",
 					"polys": 3268,
 					"verts": 1789
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2845,
+							"texid": 2
+						}
+					],
 					"name": "hb_hair2",
 					"polys": 2845,
 					"verts": 1458
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 490,
+							"texid": 1
+						}
+					],
 					"name": "hb_hat",
 					"polys": 490,
 					"verts": 271
@@ -85,6 +121,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 608,
+							"texid": 3
+						}, 
+						{
+							"polys": 2260,
+							"texid": 4
+						}, 
+						{
+							"polys": 96,
+							"texid": 2
+						}
+					],
 					"name": "hb_head",
 					"polys": 2964,
 					"verts": 1690
@@ -95,6 +145,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1374,
+							"texid": 5
+						}, 
+						{
+							"polys": 1540,
+							"texid": 0
+						}
+					],
 					"name": "leg",
 					"polys": 2914,
 					"verts": 1419
@@ -105,6 +165,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1940,
+							"texid": 1
+						}
+					],
 					"name": "boot",
 					"polys": 1940,
 					"verts": 1004
@@ -115,6 +181,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 648,
+							"texid": 6
+						}
+					],
 					"name": "pantie",
 					"polys": 648,
 					"verts": 391
@@ -125,6 +197,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1440,
+							"texid": 1
+						}
+					],
 					"name": "skirt",
 					"polys": 1440,
 					"verts": 760

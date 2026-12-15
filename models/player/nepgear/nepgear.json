@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1338,
+							"texid": 0
+						}, 
+						{
+							"polys": 124,
+							"texid": 1
+						}, 
+						{
+							"polys": 328,
+							"texid": 2
+						}
+					],
 					"name": "nepg_cabeca",
 					"polys": 1790,
 					"verts": 988
@@ -30,6 +44,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2244,
+							"texid": 2
+						}
+					],
 					"name": "nepg_cabelo",
 					"polys": 2244,
 					"verts": 1179
@@ -40,6 +60,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 140,
+							"texid": 3
+						}, 
+						{
+							"polys": 2184,
+							"texid": 2
+						}
+					],
 					"name": "nepg_cabelo2",
 					"polys": 2324,
 					"verts": 1222
@@ -50,6 +80,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2390,
+							"texid": 1
+						}
+					],
 					"name": "nepg_corpo",
 					"polys": 2390,
 					"verts": 1240
@@ -60,6 +96,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1265,
+							"texid": 1
+						}
+					],
 					"name": "nepg_corpo2",
 					"polys": 1265,
 					"verts": 722
@@ -70,6 +112,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2132,
+							"texid": 1
+						}
+					],
 					"name": "nepg_corpo3",
 					"polys": 2132,
 					"verts": 1129
@@ -80,6 +128,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2295,
+							"texid": 1
+						}
+					],
 					"name": "nepg_corpo4",
 					"polys": 2295,
 					"verts": 1185
@@ -90,6 +144,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1600,
+							"texid": 1
+						}
+					],
 					"name": "nepg_pernas",
 					"polys": 1600,
 					"verts": 833
@@ -100,6 +160,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3800,
+							"texid": 1
+						}
+					],
 					"name": "nepg_pernas2",
 					"polys": 3800,
 					"verts": 2016

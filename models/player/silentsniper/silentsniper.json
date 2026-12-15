@@ -15,6 +15,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 448,
+							"texid": 0
+						}, 
+						{
+							"polys": 804,
+							"texid": 1
+						}, 
+						{
+							"polys": 639,
+							"texid": 2
+						}, 
+						{
+							"polys": 458,
+							"texid": 3
+						}, 
+						{
+							"polys": 100,
+							"texid": 4
+						}, 
+						{
+							"polys": 188,
+							"texid": 5
+						}, 
+						{
+							"polys": 85,
+							"texid": 6
+						}
+					],
 					"name": "barneyhev_ref",
 					"polys": 2722,
 					"verts": 1444
@@ -25,6 +55,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 80,
+							"texid": 7
+						}, 
+						{
+							"polys": 240,
+							"texid": 8
+						}, 
+						{
+							"polys": 1302,
+							"texid": 9
+						}
+					],
 					"name": "chumtoad",
 					"polys": 1622,
 					"verts": 817

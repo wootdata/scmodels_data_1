@@ -25,6 +25,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 346,
+							"texid": 0
+						}, 
+						{
+							"polys": 32,
+							"texid": 1
+						}, 
+						{
+							"polys": 626,
+							"texid": 2
+						}, 
+						{
+							"polys": 227,
+							"texid": 3
+						}, 
+						{
+							"polys": 350,
+							"texid": 4
+						}, 
+						{
+							"polys": 448,
+							"texid": 5
+						}, 
+						{
+							"polys": 574,
+							"texid": 6
+						}, 
+						{
+							"polys": 94,
+							"texid": 7
+						}, 
+						{
+							"polys": 184,
+							"texid": 8
+						}
+					],
 					"name": "roshi",
 					"polys": 2881,
 					"verts": 1506

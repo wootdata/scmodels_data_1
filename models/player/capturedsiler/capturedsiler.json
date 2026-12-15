@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1070,
+							"texid": 0
+						}, 
+						{
+							"polys": 372,
+							"texid": 1
+						}, 
+						{
+							"polys": 285,
+							"texid": 2
+						}, 
+						{
+							"polys": 324,
+							"texid": 3
+						}, 
+						{
+							"polys": 80,
+							"texid": 4
+						}
+					],
 					"name": "HEV_male_torso_reference",
 					"polys": 2131,
 					"verts": 1085
@@ -35,6 +57,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 12,
+							"texid": 5
+						}, 
+						{
+							"polys": 286,
+							"texid": 6
+						}, 
+						{
+							"polys": 972,
+							"texid": 7
+						}, 
+						{
+							"polys": 334,
+							"texid": 8
+						}
+					],
 					"name": "HEV_gordon_head_reference",
 					"polys": 1604,
 					"verts": 779
@@ -45,6 +85,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1170,
+							"texid": 0
+						}, 
+						{
+							"polys": 636,
+							"texid": 1
+						}, 
+						{
+							"polys": 44,
+							"texid": 2
+						}, 
+						{
+							"polys": 22,
+							"texid": 6
+						}
+					],
 					"name": "HEV_male_legs_reference",
 					"polys": 1872,
 					"verts": 944
@@ -55,6 +113,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 68,
+							"texid": 9
+						}
+					],
 					"name": "HEV_gordon_lenses_reference",
 					"polys": 68,
 					"verts": 38
@@ -65,6 +129,7 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
@@ -75,6 +140,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 458,
+							"texid": 10
+						}, 
+						{
+							"polys": 520,
+							"texid": 11
+						}, 
+						{
+							"polys": 10,
+							"texid": 12
+						}
+					],
 					"name": "pelvis_uzi1",
 					"polys": 988,
 					"verts": 577
@@ -85,6 +164,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 458,
+							"texid": 10
+						}, 
+						{
+							"polys": 520,
+							"texid": 11
+						}, 
+						{
+							"polys": 10,
+							"texid": 12
+						}
+					],
 					"name": "pelvis_uzi2",
 					"polys": 988,
 					"verts": 577
@@ -95,6 +188,7 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
@@ -105,6 +199,7 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0

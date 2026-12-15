@@ -25,6 +25,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 122,
+							"texid": 0
+						}, 
+						{
+							"polys": 161,
+							"texid": 1
+						}, 
+						{
+							"polys": 386,
+							"texid": 2
+						}, 
+						{
+							"polys": 238,
+							"texid": 3
+						}, 
+						{
+							"polys": 245,
+							"texid": 4
+						}, 
+						{
+							"polys": 56,
+							"texid": 5
+						}, 
+						{
+							"polys": 516,
+							"texid": 6
+						}, 
+						{
+							"polys": 664,
+							"texid": 7
+						}, 
+						{
+							"polys": 150,
+							"texid": 8
+						}, 
+						{
+							"polys": 72,
+							"texid": 9
+						}
+					],
 					"name": "grunt_nerd_walter_ref",
 					"polys": 2610,
 					"verts": 1414

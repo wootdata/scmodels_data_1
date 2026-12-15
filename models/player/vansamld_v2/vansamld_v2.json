@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 926,
+							"texid": 0
+						}
+					],
 					"name": "vanSamLD",
 					"polys": 926,
 					"verts": 502

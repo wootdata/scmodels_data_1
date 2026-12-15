@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 592,
+							"texid": 0
+						}
+					],
 					"name": "Crash_2",
 					"polys": 592,
 					"verts": 305

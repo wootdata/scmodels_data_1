@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 616,
+							"texid": 0
+						}
+					],
 					"name": "DM_RFink_Biped1",
 					"polys": 616,
 					"verts": 314

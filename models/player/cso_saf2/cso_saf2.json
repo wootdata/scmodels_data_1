@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 736,
+							"texid": 0
+						}, 
+						{
+							"polys": 366,
+							"texid": 1
+						}, 
+						{
+							"polys": 354,
+							"texid": 2
+						}
+					],
 					"name": "SGP",
 					"polys": 1456,
 					"verts": 760
@@ -35,6 +49,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 282,
+							"texid": 3
+						}
+					],
 					"name": "cap_xmas_newct",
 					"polys": 282,
 					"verts": 145

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2238,
+							"texid": 0
+						}
+					],
 					"name": "joker_set",
 					"polys": 2238,
 					"verts": 1248

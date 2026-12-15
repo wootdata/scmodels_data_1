@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1298,
+							"texid": 0
+						}
+					],
 					"name": "body",
 					"polys": 1298,
 					"verts": 669
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1720,
+							"texid": 1
+						}
+					],
 					"name": "armor1",
 					"polys": 1720,
 					"verts": 843
@@ -45,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1037,
+							"texid": 1
+						}, 
+						{
+							"polys": 526,
+							"texid": 0
+						}
+					],
 					"name": "armor2",
 					"polys": 1563,
 					"verts": 861
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2852,
+							"texid": 2
+						}
+					],
 					"name": "head",
 					"polys": 2852,
 					"verts": 1449
@@ -65,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3088,
+							"texid": 2
+						}
+					],
 					"name": "hair",
 					"polys": 3088,
 					"verts": 1971
@@ -75,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 628,
+							"texid": 1
+						}
+					],
 					"name": "arm2",
 					"polys": 628,
 					"verts": 322
@@ -85,6 +125,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1829,
+							"texid": 0
+						}
+					],
 					"name": "Larm",
 					"polys": 1829,
 					"verts": 1067
@@ -95,6 +141,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1919,
+							"texid": 0
+						}
+					],
 					"name": "Rarm",
 					"polys": 1919,
 					"verts": 1096
@@ -105,6 +157,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1246,
+							"texid": 0
+						}
+					],
 					"name": "leg",
 					"polys": 1246,
 					"verts": 690
@@ -115,6 +173,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1775,
+							"texid": 0
+						}, 
+						{
+							"polys": 653,
+							"texid": 1
+						}
+					],
 					"name": "op",
 					"polys": 2428,
 					"verts": 1420

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1305,
+							"texid": 0
+						}
+					],
 					"name": "vla3",
 					"polys": 1305,
 					"verts": 687

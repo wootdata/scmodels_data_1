@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1247,
+							"texid": 0
+						}, 
+						{
+							"polys": 36,
+							"texid": 1
+						}
+					],
 					"name": "Gordon_Hi-ResDM1",
 					"polys": 1283,
 					"verts": 473

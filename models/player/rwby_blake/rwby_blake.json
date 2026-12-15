@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 412,
+							"texid": 0
+						}, 
+						{
+							"polys": 24,
+							"texid": 1
+						}, 
+						{
+							"polys": 383,
+							"texid": 2
+						}, 
+						{
+							"polys": 683,
+							"texid": 3
+						}
+					],
 					"name": "blake_torso",
 					"polys": 1502,
 					"verts": 842
@@ -35,6 +53,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2734,
+							"texid": 0
+						}
+					],
 					"name": "blake_hands",
 					"polys": 2734,
 					"verts": 1382
@@ -45,6 +69,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3357,
+							"texid": 4
+						}, 
+						{
+							"polys": 574,
+							"texid": 5
+						}
+					],
 					"name": "blake_tailcoat",
 					"polys": 3931,
 					"verts": 1801
@@ -55,6 +89,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 330,
+							"texid": 6
+						}, 
+						{
+							"polys": 56,
+							"texid": 7
+						}, 
+						{
+							"polys": 1045,
+							"texid": 8
+						}
+					],
 					"name": "blake_backpack",
 					"polys": 1431,
 					"verts": 714
@@ -65,6 +113,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3712,
+							"texid": 9
+						}
+					],
 					"name": "blake_face",
 					"polys": 3712,
 					"verts": 1562
@@ -75,6 +129,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 376,
+							"texid": 10
+						}, 
+						{
+							"polys": 372,
+							"texid": 11
+						}, 
+						{
+							"polys": 269,
+							"texid": 12
+						}
+					],
 					"name": "blake_head0",
 					"polys": 1017,
 					"verts": 498
@@ -85,6 +153,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3334,
+							"texid": 12
+						}
+					],
 					"name": "blake_hair0",
 					"polys": 3334,
 					"verts": 1699
@@ -95,6 +169,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1438,
+							"texid": 12
+						}
+					],
 					"name": "blake_hair1a",
 					"polys": 1438,
 					"verts": 1086
@@ -105,6 +185,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1333,
+							"texid": 12
+						}
+					],
 					"name": "blake_hair1b",
 					"polys": 1333,
 					"verts": 1033
@@ -115,6 +201,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2014,
+							"texid": 12
+						}
+					],
 					"name": "blake_hair2",
 					"polys": 2014,
 					"verts": 1480
@@ -125,6 +217,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 240,
+							"texid": 13
+						}, 
+						{
+							"polys": 2208,
+							"texid": 4
+						}
+					],
 					"name": "blake_ringband",
 					"polys": 2448,
 					"verts": 1250
@@ -135,6 +237,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 852,
+							"texid": 14
+						}, 
+						{
+							"polys": 420,
+							"texid": 15
+						}, 
+						{
+							"polys": 112,
+							"texid": 16
+						}, 
+						{
+							"polys": 282,
+							"texid": 0
+						}, 
+						{
+							"polys": 268,
+							"texid": 17
+						}
+					],
 					"name": "blake_bottom",
 					"polys": 1934,
 					"verts": 1070
@@ -145,6 +269,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 725,
+							"texid": 18
+						}, 
+						{
+							"polys": 119,
+							"texid": 19
+						}
+					],
 					"name": "blake_boots",
 					"polys": 844,
 					"verts": 448

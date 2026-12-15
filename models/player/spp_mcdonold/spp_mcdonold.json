@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 677,
+							"texid": 0
+						}, 
+						{
+							"polys": 120,
+							"texid": 1
+						}
+					],
 					"name": "ronny",
 					"polys": 797,
 					"verts": 407

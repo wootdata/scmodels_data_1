@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1472,
+							"texid": 0
+						}
+					],
 					"name": "touhou_kogasa1",
 					"polys": 1472,
 					"verts": 790
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1061,
+							"texid": 0
+						}
+					],
 					"name": "touhou_kogasa2",
 					"polys": 1061,
 					"verts": 746
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1216,
+							"texid": 0
+						}
+					],
 					"name": "touhou_kogasa3",
 					"polys": 1216,
 					"verts": 676
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 324,
+							"texid": 0
+						}
+					],
 					"name": "touhou_kogasa4",
 					"polys": 324,
 					"verts": 172
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 372,
+							"texid": 0
+						}
+					],
 					"name": "touhou_kogasa5",
 					"polys": 372,
 					"verts": 226

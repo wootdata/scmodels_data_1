@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 808,
+							"texid": 0
+						}
+					],
 					"name": "magog-riggedbetter",
 					"polys": 808,
 					"verts": 405

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1642,
+							"texid": 0
+						}
+					],
 					"name": "ShikiRyougi",
 					"polys": 1642,
 					"verts": 957
